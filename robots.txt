@@ -1,0 +1,7 @@
+# data.twistor.co
+# /docs/ evidence pages and the OAuth callback carry noindex tags instead.
+User-agent: *
+Allow: /
+Disallow: /qa-screenshots/
+
+Sitemap: https://data.twistor.co/sitemap.xml
